@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For my pretty girl</title>
+<meta name="claude:search" content="A romantic long-distance birthday card. A swaying garden of different daisies, a birthday cake with candles to blow out, confetti, and a loving letter. Soft twilight pink and purple, like a digital love letter or birthday card.">
+<style>
+:root{--bg1:#fde4f0;--bg2:#e9d5ff;--card:#ffffffd9;--text:#5b1a47;--accent:#d6336c;--btn:#d6336c;--btntext:#fff;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a0f2e;--bg2:#1b1040;--card:#2a1233d9;--text:#ffe6f3;--accent:#ff8fc0;--btn:#ff6fae;--btntext:#2a0f2e}}
+:root[data-theme="dark"]{--bg1:#2a0f2e;--bg2:#1b1040;--card:#2a1233d9;--text:#ffe6f3;--accent:#ff8fc0;--btn:#ff6fae;--btntext:#2a0f2e}
+html,body{margin:0;min-height:100%}
+body{background:linear-gradient(180deg,var(--bg1),var(--bg2));background-attachment:fixed;color:var(--text);font-family:Georgia,"Times New Roman",serif;text-align:center;overflow-x:hidden;padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+.wrap{position:relative;z-index:2;max-width:400px;margin:0 auto;padding:24px 16px}
+.card{background:var(--card);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:28px;padding:26px 20px;box-shadow:0 12px 40px #0003;margin-top:16px}
+h1{font-size:1.9rem;margin:0 0 8px;color:var(--accent);line-height:1.2;font-style:italic}
+p{font-size:1.1rem;line-height:1.65;margin:12px 0}
+.step{display:none}.step.on{display:block;animation:pop .8s ease}
+button{background:var(--btn);color:var(--btntext);border:0;border-radius:999px;padding:14px 28px;font-size:1.05rem;font-family:inherit;cursor:pointer;margin-top:10px}
+.gift{background:none;font-size:5rem;padding:0;animation:bounce 1.4s infinite}
+.cake{width:230px;max-width:80%;cursor:pointer}
+.fl{transform-origin:50% 100%;animation:flick .25s infinite alternate}
+.out .fl{display:none}
+.line{opacity:0;transform:translateY(14px);transition:all 1s ease}
+.line.show{opacity:1;transform:none}
+.miles{font-size:1.3rem;color:var(--accent);font-style:italic}
+#garden{position:fixed;left:0;right:0;bottom:0;height:150px;z-index:1;pointer-events:none}
+.g{pointer-events:auto;cursor:pointer;position:absolute;bottom:0;transform-origin:50% 100%;animation:sway 3.5s ease-in-out infinite alternate}
+.p{position:fixed;top:-30px;z-index:3;pointer-events:none;animation:fall linear forwards}
+@keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+@keyframes flick{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.9,1.12) rotate(3deg)}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes fall{to{transform:translateY(115vh) rotate(500deg)}}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.tile{margin:0;padding:14px 8px;border-radius:18px;font-size:.95rem;line-height:1.3;background:var(--card);color:var(--text);border:2px solid var(--accent)}
+.tile:active{transform:scale(.95)}
+#note{min-height:5.5em;font-size:1.1rem}
+#pdaisy{cursor:pointer;max-width:70%;height:auto}
+#pdaisy ellipse{transition:all .5s}
+.gone{opacity:0;transform:translateY(60px)}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="card">
+  <div class="step on" id="s1">
+   <h1>Happy Birthday 🎂</h1>
+   <p>Even from far away, I made something just for you…</p>
+   <button class="gift" id="gift" aria-label="Open gift">🎁</button><br>
+   <button id="b1">Tap to open</button>
+  </div>
+  <div class="step" id="s2">
+   <h1>Make a wish 🕯️</h1>
+   <p>Close your eyes, think of us, and tap the cake to blow out the candles.</p>
+   <svg class="cake" id="cake" viewBox="0 0 200 190" aria-label="Birthday cake">
+    <g id="cs">
+     <g transform="translate(70,28)"><rect x="-3" y="14" width="6" height="30" rx="2" fill="#a78bfa"/><ellipse class="fl" cx="0" cy="8" rx="5" ry="9" fill="#ffb703"/></g>
+     <g transform="translate(100,22)"><rect x="-3" y="14" width="6" height="30" rx="2" fill="#f472b6"/><ellipse class="fl" cx="0" cy="8" rx="5" ry="9" fill="#ffb703"/></g>
+     <g transform="translate(130,28)"><rect x="-3" y="14" width="6" height="30" rx="2" fill="#60a5fa"/><ellipse class="fl" cx="0" cy="8" rx="5" ry="9" fill="#ffb703"/></g>
+    </g>
+    <rect x="45" y="68" width="110" height="46" rx="10" fill="#ffd6e7"/>
+    <path d="M45 78q10 14 20 0t20 0 20 0 20 0 20 0 10 0v-6a10 10 0 0 0-10-10H55a10 10 0 0 0-10 10z" fill="#fff"/>
+    <rect x="25" y="112" width="150" height="58" rx="12" fill="#f9a8d4"/>
+    <path d="M25 124q12 16 25 0t25 0 25 0 25 0 25 0 25 0v-6a12 12 0 0 0-12-12H37a12 12 0 0 0-12 12z" fill="#fff"/>
+    <circle cx="55" cy="150" r="5" fill="#fff"/><circle cx="100" cy="155" r="5" fill="#fde68a"/><circle cx="145" cy="150" r="5" fill="#fff"/>
+    <ellipse cx="100" cy="174" rx="92" ry="9" fill="#e9d5ff"/>
+   </svg>
+   <p id="hint">Tap the cake 💨</p>
+  </div>
+  <div class="step" id="s3">
+   <h1>My pretty girl 💖</h1>
+   <p class="miles">We’re so far apart, but you’re always closest to my heart.</p>
+   <p class="line">Same moon, same sky, different cities. Every night I look up and find you there. 🌙</p>
+   <p class="line">I can’t hug you today, so I’m sending you the love I have for you. 🤗</p>
+   <p class="line">Distance is only a test of how far love can travel, and ours goes all the way.</p>
+   <p class="line">Even from afar, I'm happy to have you in my life. I may not be beside you today, but I'll always be here, loving you and cheering for you. 🥹💗</p>
+   <p class="line">I can’t wait for the day I finally hear your voice and see your smile for real.</p>
+   <p class="line"><b>Happy Birthday, my pretty girl. I love you, today and always. ❤️</b></p>
+   <div class="line">
+    <p class="miles">Tap the daisy petals 🌼</p>
+    <svg id="pdaisy" viewBox="-60 -60 120 120" aria-label="Daisy"></svg>
+    <p id="pmsg">Pick a petal…</p>
+    <p class="miles">Little surprises for you 👇</p>
+    <div class="grid">
+     <button class="tile" data-m="Close your eyes and imagine my voice saying your name. I’m right here with you. 💌">💌 When you miss me</button>
+     <button class="tile" data-m="Look at the moon. I’m looking at it too. Goodnight, my pretty girl. 🌙">🌙 When you can’t sleep</button>
+     <button class="tile" data-m="I’ve never seen your smile, but I know it’s beautiful, because it’s you. 😊">😊 When you need a smile</button>
+     <button class="tile" data-m="Sending you the biggest, warmest hug through the screen. Hold on tight! 🤗">🤗 Send a hug</button>
+     <button class="tile" data-m="One day I’ll say it out loud and you’ll hear it in my voice: I love you. 🎵">🎵 Hear my voice</button>
+     <button class="tile" data-m="One day we’ll meet, and I’ll hear your laugh and see your smile for the first time. Best day ever. ✨">✨ Our someday</button>
+    </div>
+    <p id="note" class="miles">Tap a surprise 💖</p>
+   </div>
+  </div>
+ </div>
+</div>
+<div id="garden"></div>
+<script>
+function daisy(n,pw,pl,pc,cc,ring){
+ var s='<svg viewBox="-50 -50 100 100" width="100%" height="100%">';
+ for(var i=0;i<n;i++){s+='<ellipse cx="0" cy="'+(-pl/2-6)+'" rx="'+pw+'" ry="'+(pl/2)+'" fill="'+pc+'" transform="rotate('+(360/n*i)+')"/>';}
+ if(ring){s+='<circle r="15" fill="'+ring+'"/>';}
+ return s+'<circle r="11" fill="'+cc+'"/><circle r="4" cx="-3" cy="-3" fill="#fff5" /></svg>';
+}
+var types=[
+ function(){return daisy(12,5,30,"#ffffff","#facc15")},
+ function(){return daisy(16,3.5,32,"#fde047","#92400e")},
+ function(){return daisy(20,4,32,"#f472b6","#fde68a")},
+ function(){return daisy(24,2.5,34,"#a78bfa","#fbbf24")},
+ function(){return daisy(10,7,28,"#fb923c","#7c2d12","#fed7aa")},
+ function(){return daisy(14,4.5,30,"#93c5fd","#fef08a")}
+];
+var gd=document.getElementById("garden"),W=Math.max(window.innerWidth,320),cnt=Math.round(W/55);
+for(var i=0;i<cnt;i++){
+ var d=document.createElement("div"),h=60+Math.random()*70,sz=34+Math.random()*26;
+ d.className="g";d.style.left=(i*(W/cnt)+Math.random()*10)+"px";
+ d.style.animationDelay=(-Math.random()*3)+"s";d.style.animationDuration=(2.8+Math.random()*2)+"s";
+ d.innerHTML='<div style="width:3px;height:'+h+'px;background:#4ade80;margin:0 auto;border-radius:2px;position:relative"><div style="position:absolute;top:-'+(sz-6)+'px;left:'+(-(sz/2)+1.5)+'px;width:'+sz+'px;height:'+sz+'px">'+types[i%types.length]()+'</div></div>';
+ gd.appendChild(d);
+}
+function rain(){
+ for(var i=0;i<26;i++){
+  var p=document.createElement("div");p.className="p";
+  p.style.left=Math.random()*100+"vw";p.style.width=p.style.height=(22+Math.random()*20)+"px";
+  p.style.animationDuration=(3+Math.random()*4)+"s";p.style.animationDelay=(Math.random()*1.5)+"s";
+  p.innerHTML=types[i%types.length]();document.body.appendChild(p);
+  (function(n){setTimeout(function(){n.remove()},9000)})(p);
+ }
+}
+function go(a,b){document.getElementById(a).className="step";document.getElementById(b).className="step on"}
+function open1(){go("s1","s2")}
+document.getElementById("gift").onclick=open1;document.getElementById("b1").onclick=open1;
+function burst(list){
+ for(var i=0;i<16;i++){
+  var p=document.createElement("div");p.className="p";
+  p.style.left=Math.random()*100+"vw";p.style.fontSize=(20+Math.random()*18)+"px";
+  p.style.animationDuration=(2+Math.random()*2.5)+"s";p.style.animationDelay=(Math.random()*.6)+"s";
+  p.textContent=list[i%list.length];document.body.appendChild(p);
+  (function(n){setTimeout(function(){n.remove()},6000)})(p);
+ }
+}
+gd.addEventListener("click",function(){burst(["🌼","💖","🌸"])});
+var tl=document.querySelectorAll(".tile");
+for(var k=0;k<tl.length;k++){tl[k].onclick=function(){document.getElementById("note").textContent=this.getAttribute("data-m");burst(["💖","💕","✨"])}}
+var pm=["I think of you every day 💭","You make me smile without even trying 😊","I wish I could hear your voice 🎧","I dream of your smile ✨","You make my days better 🌞","I’m so lucky I found you 🍀","My heart says your name 💓","I love you 💖"],pn=0,pd=document.getElementById("pdaisy"),ps="";
+for(var j=0;j<8;j++){ps+='<ellipse data-i="'+j+'" cx="0" cy="-30" rx="10" ry="22" fill="'+(j%2?"#f9a8d4":"#ffffff")+'" stroke="#f472b6" stroke-width="1" transform="rotate('+(45*j)+')"/>'}
+pd.innerHTML=ps+'<circle r="13" fill="#facc15"/>';
+pd.onclick=function(e){
+ var t=e.target;if(t.tagName!=="ellipse"||t.getAttribute("class")==="gone")return;
+ t.setAttribute("class","gone");
+ document.getElementById("pmsg").textContent=pm[pn];pn++;
+ if(pn===8){burst(["🌼","💖","🎉"]);}
+};
+var blown=false;
+document.getElementById("cake").onclick=function(){
+ if(blown)return;blown=true;this.className.baseVal+=" out";
+ document.getElementById("hint").textContent="Your wish will come true 💫";
+ rain();
+ setTimeout(function(){
+  go("s2","s3");
+  var L=document.querySelectorAll(".line");
+  for(var i=0;i<L.length;i++){(function(e,t){setTimeout(function(){e.className="line show"},t)})(L[i],600+i*1500)}
+ },2200);
+};
+</script>
+</body>
+</html>
